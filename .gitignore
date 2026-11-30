@@ -1,0 +1,14 @@
+# Output of `python3 main.py`
+/output/
+
+# Build and render scratch
+_render*
+out/
+
+# Transcript bundles produced by the make.fun kit
+bundle.tar.gz
+transcripts*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
