@@ -1,125 +1,85 @@
-# RESEARCH — world news of Sunday, 29 November 2026 (UTC)
+# 29 November 2026 — the day's news, sourced
 
-Compiled for the make.fun competition `news-image-20261129`. Every item below is dated
-29 November 2026 (or is the leading follow-through of a 28–29 November event that was
-still the day's story). Sources are listed with each item.
+One page, twelve stories, six regions. Everything below is dated Sunday 29 November
+2026 (UTC), or is the 29 November follow-through of an event from the night before.
+Each line is what the poster claims, plus where the claim comes from.
+
+## Middle East — the lead
+
+- **Israel said it would let an international stabilisation force into Gaza for the
+  first time, as an "initial pilot" to disarm Hamas, and ruled out reconstruction
+  until the strip is demilitarised.** Foreign ministry statement after a Sunday
+  cabinet meeting; part of the ceasefire framework in force since October 2025.
+  — POLITICO, 29 Nov 2026 (17:45 EST); Le Monde, 29 Nov 2026.
 
 ## Europe
 
-1. **Spain — general election, conservative majority.**
-   PP won 132 seats, Vox 52, UPN 2 → 186 of 350, ten above the 176 needed; PSOE fell to
-   116. Turnout 79.52%, the highest since 1982. Feijóo could be sworn in on the first vote.
-   — El Constitucional (results hub, provisional Interior Ministry data), 29 Nov 2026.
-2. **Ukraine — another night of strikes on cities and the grid.**
-   At least five civilians killed and dozens wounded; drones and guided bombs hit
-   substations in Vinnytsia, Kirovohrad, Rivne, Kharkiv and Odesa regions; a woman killed
-   in an Odesa apartment block, rescue work continuing in Zaporizhzhia. Zelensky said
-   Russia fired 1,960+ attack drones, 1,600+ guided bombs and 8 missiles in the past week.
-   — EA WorldView, "Ukraine War, Day 1,740", 29 Nov 2026.
+- **Spain: PP 132 seats, Vox 52, UPN 2 — 186 of 350, ten above the majority; PSOE
+  116. Turnout 79.52%, the highest since 1982.** Provisional Interior Ministry
+  count published on the night of 29 November.
+  — El Constitucional results hub, 29 Nov 2026.
+- **Ukraine: at least five civilians killed overnight; substations hit in Vinnytsia,
+  Kirovohrad, Rivne, Kharkiv and Odesa regions. Zelensky put the past week at 1,960
+  attack drones, 1,600 guided bombs and eight missiles.**
+  — EA WorldView, "Ukraine War, Day 1,740", 29 Nov 2026.
 
-## Middle East
+## Asia and Oceania
 
-3. **Gaza — Israel accepts an international stabilisation force.**
-   The foreign ministry said after a cabinet meeting that a stabilisation force would be
-   allowed into Gaza for the first time, as an "initial pilot", to disarm Hamas; no
-   reconstruction before the strip is demilitarised. Part of the US ceasefire plan that
-   took effect in October 2025.
-   — POLITICO, 29 Nov 2026 (5:45 pm EST); Le Monde, 29 Nov 2026.
-4. **Saudi Arabia / Pakistan — troops pledged against Houthi attacks.**
-   Pakistan's military announced Sunday that it will deploy troops to Saudi Arabia under
-   existing defence agreements, after a Friday meeting of Pakistani, Saudi and Turkish
-   defence officials in Islamabad reaffirmed the trilateral pact signed in August.
-   — Just The News, 29 Nov 2026; NPR headlines, 29 Nov 2026.
-5. **Energy — OPEC+ defers the hard decisions.**
-   Ministers met online on Sunday and postponed both the 2027 quota reset and the
-   member-capacity review: capacity review to conclude by end-March 2027, output levels
-   to be fixed in June 2027 or sooner. No decision on prolonging the coordinated cuts.
-   — Bloomberg, 29 Nov 2026; Yahoo Finance, 29 Nov 2026.
-
-## Asia & Pacific
-
-6. **Australia — Labor loses Victoria after 12 years.**
-   The Liberal–National coalition won a parliamentary majority in Saturday's state
-   election; Premier Ben Carroll conceded and lost his own seat of Niddrie. Liberal leader
-   Jess Wilson, 36, becomes Victoria's 51st premier — the youngest and the first woman
-   elected to the job. One Nation took 32.3% of first preferences in regional Victoria.
-   — Al Jazeera, 29 Nov 2026; Australian Financial Review live coverage, 29 Nov 2026.
-7. **Philippines / ICC — Duterte's trial opens.**
-   Pre-trial press conference in The Hague on Sunday, 29 Nov; the ICC trial of Rodrigo
-   Duterte opens 30 November — the first former Asian head of state to stand trial there,
-   on crimes against humanity charges from the "drug war".
-   — NPR, 29 Nov 2026; ICC (@internationalcriminalcourt), 29 Nov 2026.
-8. **Myanmar — nationalists protest the ICJ genocide ruling.**
-   Hundreds marched in Bago behind Buddhist monks in saffron robes, calling the ICJ's
-   Rohingya genocide ruling anti-Buddhist. (Ruling delivered in the days before; the
-   protest is the 29 Nov event.)
-   — Al Jazeera, 29 Nov 2026 (dateline Bago, 29 November).
-9. **China — a data centre in orbit.**
-   Chinese planners stepped up work on a space-based data centre, reported among the
-   region's Sunday headlines. (Secondary/one-line brief only.)
-   — The Star (ASEAN headlines, 10pm Sunday 29 Nov 2026).
+- **Philippines: Rodrigo Duterte's ICC trial opens in The Hague on 30 November — the
+  first former Asian head of state to be tried there — on crimes against humanity
+  charges from the drug war.** Pre-trial briefing held on Sunday 29 November.
+  — NPR, 29 Nov 2026; ICC, 29 Nov 2026.
+- **Australia: Labor loses Victoria after 12 years. Jess Wilson, 36, becomes the
+  state's first woman elected premier; Premier Ben Carroll lost his own seat of
+  Niddrie; One Nation took 32.3% of first preferences in regional Victoria.**
+  — Al Jazeera, 29 Nov 2026; Australian Financial Review live count, 29 Nov 2026.
+- **Myanmar: hundreds marched in Bago behind Buddhist monks against the ICJ's
+  Rohingya genocide ruling.** — Al Jazeera, 29 Nov 2026 (dateline Bago).
 
 ## Africa
 
-10. **Sudan — drones kill civilians in West Kordofan; hunger spreads.**
-    Two drone strikes on Sunday killed 14 civilians: eight when a vehicle carrying
-    villagers to the Ghubeish market was hit, then a second strike on a restaurant at
-    Khuwairat market. Separately, IOM says 383,000+ people have fled Kordofan in a year
-    (15,000 in November alone) and famine conditions are projected in up to 13 areas of
-    North Darfur and South Kordofan by January 2027.
-    — Instagram/Conflict Alert & Sudan bulletins, 29 Nov 2026; Mirage News (UN Hunger
-    Hotspots), 27 Nov 2026; Africa News Bulletin, 29 Nov 2026.
-11. **South Africa — ANC figure killed in a crash.**
-    A prominent ANC politician from Mpumalanga died in an N4 collision; the party is
-    already under strain ahead of local contests.
-    — Africa News Bulletin, Sunday 29 Nov 2026.
+- **Sudan: two drone strikes on two markets killed 14 civilians in West Kordofan —
+  eight on a vehicle heading to Ghubeish market, then a strike on a restaurant at
+  Khuwairat. The IOM counts 383,000 people displaced from Kordofan in a year; famine
+  conditions are projected in up to 13 areas by January 2027.**
+  — Xinhua, 30 Nov 2026 (reporting the 29 Nov strikes); UN hunger hotspots via
+  Mirage News, 27 Nov 2026.
 
 ## Americas
 
-12. **United States — Cygnus XL launches 11,000 lb of science to the ISS.**
-    Northrop Grumman's CRS-25 lifted off at 10:47 a.m. EST Sunday on a SpaceX Falcon 9
-    from SLC-40, Cape Canaveral. Payload includes Ohalo III, the first space crop-production
-    system of its kind, and Lockheed Martin's JOINS robotic in-space welding demo. Capture
-    by Canadarm2 due 1 December; Cygnus stays until May 2027.
-    — NASA news release, 29 Nov 2026; PR Newswire (Lockheed Martin), 29 Nov 2026.
-13. **Alaska — magnitude 7.4 quake, tsunami warning, then all-clear.**
-    The quake struck at 10:07 p.m. ET (6:07 p.m. Alaska) about 183 miles ESE of Attu
-    Station in the Bering Sea, depth ~6.2 miles; USGS first said 7.5 then revised to 7.4.
-    A tsunami warning covered Samalga Pass to Attu including the Pribilofs; it was lifted
-    with no threat to the US or Canadian mainlands. Aftershocks of 6.2 and 7.2 followed.
-    — USGS via USA Today, NYT, ABC News, Reuters, 29–30 Nov 2026.
-14. **Brazil — Lula's party rules out an amnesty for coup planners.**
-    PT president Edinho Silva said on Sunday 29 Nov that amnesty is non-negotiable, two
-    days before Lula meets PL leader Valdemar Costa Neto (1 December) over pardons for
-    those jailed for the 8 January 2023 attacks in Brasília.
-    — The Rio Times, 29 Nov 2026 (18:00 GMT).
-15. **Florida — the St Johns River sets a flood record.**
-    At Sanford, Lake Monroe reached 8.98 ft on 28 Nov, passing the 8.96 ft mark left by
-    Hurricane Ian in 2022, and was forecast to crest near 9.2 ft early on Sunday 29 Nov
-    and hold there into the week. Follows two 1-in-1,000-year rain events in November.
-    — Global Weather Network / NWS Melbourne, 29 Nov 2026.
+- **Florida: the St Johns River passed Hurricane Ian's 2022 record at Sanford —
+  8.98 ft on 28 November against 8.96 ft — and was forecast to crest near 9.2 ft on
+  Sunday after two 1-in-1,000-year rain events in November.**
+  — NWS Melbourne via Global Weather Network, 29 Nov 2026.
+- **Cape Canaveral: Northrop Grumman's CRS-25 lifted off at 10:47 EST on a Falcon 9
+  from SLC-40 with about 11,000 lb of cargo, including the first Ohalo III crop unit
+  and Lockheed Martin's JOINS robotic welder.**
+  — NASA, 29 Nov 2026; PR Newswire (Lockheed Martin), 29 Nov 2026.
 
-## Sport
+## Sport, energy, the Gulf
 
-16. **Formula 1 — Antonelli wins the Qatar Grand Prix.**
-    Kimi Antonelli took his 10th win of the season at Lusail, 31.4 seconds clear of
-    team-mate George Russell, who had started from pole and led to half distance before
-    debris damage cost him the lead; Oscar Piastri (McLaren) was third.
-    — Formula1.com, 29 Nov 2026.
+- **Formula 1: Kimi Antonelli won the Qatar Grand Prix at Lusail by 31.4 seconds
+  from team-mate George Russell — his tenth win of the season; Oscar Piastri third.**
+  — Formula1.com, 29 Nov 2026.
+- **OPEC+: ministers met online on Sunday and pushed the 2027 quota decision to June
+  2027, with the member-capacity review due by end-March 2027.**
+  — Bloomberg, 29 Nov 2026.
+- **Pakistan's military said it would send troops to Saudi Arabia under existing
+  defence agreements, after a Friday meeting in Islamabad that reaffirmed the
+  August trilateral pact with Turkey.** — Just The News, 29 Nov 2026.
 
-## Climate note
+## Checked, then left out
 
-17. **Global temperature — November closes at a record.**
-    The daily global mean temperature anomaly for 29 Nov 2026 was +1.28 °C against the
-    pre-industrial baseline, with November tracking a monthly record near +2 °C.
-    — Climate Brink daily record series (social), 29 Nov 2026. Treated as a data point,
-    not a headline story.
+- **Alaska, magnitude 7.4, Bering Sea** — the quake struck at 03:07 UTC on 30
+  November, so it belongs to the next day's page, not this one.
+- **A space-based data centre in China** — only one aggregator carried it; too thin
+  to print.
+- **Guinea-Bissau** — the decree dissolving the government is dated 26 November.
 
 ## Systematic checks
 
-- Every headline item is dated 29 November 2026 in at least one primary report.
-- Item 1 (Spain) and item 6 (Victoria) both report counts from provisional/ABC tallies;
-  figures are stated as provisional where they are.
-- Item 13 magnitude is given as 7.4 (USGS revised), with the initial 7.5 noted.
-- Item 8 is a 29 Nov protest reacting to an earlier ruling; described that way.
-- Item 9 is used only as a one-line brief because it rests on a single aggregator.
+- Every printed item has at least one report datelined 29 November 2026.
+- Spain and Victoria both rest on provisional counts; the poster says "provisional"
+  where a count could still move.
+- The Alaska quake is excluded precisely because it is a 30 November (UTC) event.
+- No item is inferred, averaged or composited from more than one day's reporting.

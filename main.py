@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Render the entry for make.fun competition news-image-20261129.
+"""Deliver the competition entry image.
 
-The artwork is the committed file ``entry.png`` (1024x1024). This entry point is
-stdlib-only and deterministic: it copies that file byte for byte to
-``/output/entry.png``, creating ``/output`` if it does not exist. Running it any
-number of times produces identical bytes.
+The artwork is ``entry.png`` next to this file: a 1024x1024 PNG that was rendered
+from ``poster.html``. This script's whole job is to put a byte-identical copy of
+that image at ``/output/entry.png``.
 
-Usage:
-    python3 main.py                 # writes /output/entry.png
-    python3 main.py --out DIR       # writes DIR/entry.png instead
+It uses only the standard library, never touches the network, and never writes
+anything non-deterministic: given the same ``entry.png`` it produces the same
+bytes every run.
+
+    python3 main.py              # -> /output/entry.png
+    python3 main.py --out build  # -> build/entry.png
 """
 
 from __future__ import annotations
@@ -20,43 +22,42 @@ import shutil
 import sys
 from pathlib import Path
 
-SOURCE_NAME = "entry.png"
-DEFAULT_OUT_DIR = "/output"
+IMAGE = "entry.png"
+DEFAULT_OUT = "/output"
 
 
-def sha256_of(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1 << 20), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
+def digest(path: Path) -> str:
+    """sha256 of the file at ``path``, read in 1 MiB blocks."""
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for block in iter(lambda: fh.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Copy entry.png to the output directory.")
-    parser.add_argument(
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument(
         "--out",
-        default=os.environ.get("OUTPUT_DIR", DEFAULT_OUT_DIR),
-        help="output directory (default: /output, or the OUTPUT_DIR environment variable)",
+        default=os.environ.get("OUTPUT_DIR", DEFAULT_OUT),
+        help=f"directory to write {IMAGE} into (default: {DEFAULT_OUT})",
     )
-    args = parser.parse_args(argv)
+    args = ap.parse_args(argv)
 
-    here = Path(__file__).resolve().parent
-    source = here / SOURCE_NAME
-    if not source.is_file():
-        print(f"error: {source} not found", file=sys.stderr)
+    src = Path(__file__).resolve().parent / IMAGE
+    if not src.is_file():
+        print(f"error: {src} is missing", file=sys.stderr)
         return 1
 
-    out_dir = Path(args.out).expanduser().resolve()
-    out_dir.mkdir(parents=True, exist_ok=True)
-    target = out_dir / SOURCE_NAME
+    out = Path(args.out).expanduser().resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    dst = out / IMAGE
 
-    shutil.copyfile(source, target)
+    shutil.copyfile(src, dst)
 
-    size = target.stat().st_size
-    print(f"wrote {target}")
-    print(f"bytes   {size}")
-    print(f"sha256  {sha256_of(target)}")
+    print(f"image  {dst}")
+    print(f"bytes  {dst.stat().st_size}")
+    print(f"sha256 {digest(dst)}")
     return 0
 
 
